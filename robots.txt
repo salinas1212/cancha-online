@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://por-dentro-3d.github.io/sitemap.xml
+Sitemap: https://salinas1212.github.io/cancha-online/sitemap.xml
